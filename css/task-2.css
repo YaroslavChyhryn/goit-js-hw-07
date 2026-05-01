@@ -1,0 +1,21 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap');
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.gallery__item {
+  flex: 0 0 auto;
+}
+
+.gallery__image {
+  display: block;
+  width: 360px;
+  height: 300px;
+  object-fit: cover;
+}
